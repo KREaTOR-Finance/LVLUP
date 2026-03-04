@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "LEVEL UP",
+    "slug": "lvlup-mobile",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0F0F12"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "finance.kreator.lvlup",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F0F12"
+      }
+    },
+    "plugins": [],
+    "extra": {
+      "cluster": "devnet"
+    }
+  }
+}
